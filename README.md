@@ -27,8 +27,7 @@ I’m especially interested in:
 - JavaScript
 
 ### AI / ML / Data Science
-- TensorFlow
-- Keras
+- Pytorch
 - Scikit-learn
 - Data analysis and model building
 
