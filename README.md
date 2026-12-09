@@ -43,14 +43,6 @@ I’m especially interested in:
 - Strengthening DSA in Java
 - Improving my ML and data science skills through hands-on projects
 
-## Featured Projects
-- [AI Project 1](https://github.com/Madhura-Kedar)
-- [ML Model Project](https://github.com/Madhura-Kedar)
-- [Deep Learning Project](https://github.com/Madhura-Kedar)
-- [Java DSA Practice](https://github.com/Madhura-Kedar)
-
-> Replace the links above with your actual repositories to make your profile look more professional.
-
 ## GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Madhura-Kedar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
