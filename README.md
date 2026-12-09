@@ -43,15 +43,6 @@ I’m especially interested in:
 - Strengthening DSA in Java
 - Improving my ML and data science skills through hands-on projects
 
-## GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Madhura-Kedar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhura-Kedar&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
 ## Connect with Me
 - LinkedIn: https://www.linkedin.com/in/madhura-kedar-55408b37a/
 - GitHub: https://github.com/Madhura-Kedar
