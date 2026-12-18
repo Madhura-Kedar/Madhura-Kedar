@@ -68,17 +68,6 @@ I'm a Computer Engineering student interested in building intelligent applicatio
 - Java DSA and problem solving
 - Building and deploying ML applications
 
-## 📈 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Madhura-Kedar&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhura-Kedar&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Madhura-Kedar&theme=github-dark-blue&hide_border=true" />
-</p>
-
 ## 🤝 Let's Connect
 
 I'm always interested in learning, collaborating and building meaningful projects.
