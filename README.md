@@ -55,10 +55,10 @@ I'm a Computer Engineering student interested in building intelligent applicatio
 
 | Project | Description | Tech |
 |---|---|---|
-| CreditWise | Loan approval prediction web application | Python, Flask, Scikit-learn |
-| NexAI Hinglish Order Desk | Voice and text-based ordering assistant | React, Flask, Gemini API |
-| Deep Learning Projects | ANN, CNN and RNN implementations | Python, PyTorch |
-| OceanRescue | AI-driven marine debris detection and tracking | AI, React, FastAPI |
+| [AI Learned Flappy Bird](https://github.com/Madhura-Kedar/Ai-learned-Flappy-Bird) | Deep Q-Network agent trained to play Flappy Bird | Python, PyTorch |
+| [VeriClass](https://github.com/Madhura-Kedar/veri-class) | AI-powered attendance using face and voice recognition | Python, Streamlit, Supabase |
+| [Chat Summarizer](https://github.com/Madhura-Kedar/chat-summarizer-t5-fastapi) | T5-based chat summarization web application | FastAPI, Hugging Face Transformers |
+| [Customer Complaint Intelligence Platform](https://github.com/Madhura-Kedar/complaints-platform) | Routes and prioritizes complaints with risk scoring and spike alerts | Python, scikit-learn, Streamlit |
 
 ## 📚 Currently Learning
 
